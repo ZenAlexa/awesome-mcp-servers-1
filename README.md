@@ -426,6 +426,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
  
 - <img height="12" width="12" src="https://cdn.zapier.com/zapier/images/favicon.ico" alt="Zapier Logo" /> [Zapier](https://zapier.com/mcp) - Connect your AI Agents to 8,000 apps instantly.
 
+- <img height="12" width="12" src="https://raw.githubusercontent.com/olo-dot-io/Uni-CLI/main/docs/public/favicon.ico" alt="Uni-CLI" /> [Uni-CLI](https://github.com/olo-dot-io/Uni-CLI) - Universal CLI for AI agents with built-in MCP server. 756 commands across 167 sites (web, desktop, Electron apps) exposed as MCP tools via `unicli mcp serve`. Self-repairing YAML adapters, ~80 tokens per call.
+
 <br />
 
 ## 💬 <a name="language"></a>Language & Translation
